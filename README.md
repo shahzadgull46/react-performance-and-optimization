@@ -1,4 +1,9 @@
   # React Performance and Optimization
+  ## 🚀 Live Demo
+
+Experience the project live:
+
+👉 https://react-performance-and-optimization.vercel.app
 # React Performance & Optimization Notes
 
 A comprehensive collection of modern React concepts, optimization techniques, custom hooks, bundlers, lazy loading, Suspense, and scalable frontend development patterns.
